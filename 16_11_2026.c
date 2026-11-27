@@ -20,7 +20,7 @@ int main (int argc, char * argv[]) {
 	if (fin) { /* Se fin è fiversa da NULL */
 		cont = 0;
 		for (i=0; i<NVAL; i++) {
-			fscan(fin, "%d", &val);
+			fscanf(fin, "%d", &val);
 			if (is_primo(val))
 				cont++;
 		}
